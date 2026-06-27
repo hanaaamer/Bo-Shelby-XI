@@ -1,0 +1,719 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description"
+        content="بو شيلبي التاسع عشر — بدلات كتان فاخرة خالدة. Bo Shelby XIX — Timeless Linen Suits." />
+    <meta name="keywords" content="بدلات كتان, linen suits, luxury suits, Bo Shelby, menswear" />
+    <title>Bo Shelby XIX — Linen Suits</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@200;300;400;500;600&family=Cairo:wght@200;300;400;500;600;700;800&family=Noto+Sans+Arabic:wght@200;300;400;500;600;700&display=swap"
+        rel="stylesheet" />
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="overrides.css" />
+</head>
+
+<body>
+
+    <!-- ============ CURSOR ============ -->
+    <div class="custom-cursor" id="cursor"></div>
+    <div class="custom-cursor-dot" id="cursor-dot"></div>
+
+    <!-- ============ ANNOUNCEMENT BAR ============ -->
+    <div class="announcement-bar">
+        <span data-i18n="announcement_text">FREE SHIPPING ON ALL ORDERS OVER $200</span>
+    </div>
+
+    <!-- ============ NAV ============ -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-inner">
+            <div class="nav-left">
+                <button class="menu-btn hamburger" id="menu-btn" aria-label="Open Menu">
+                    <span class="menu-btn-icon">
+                        <span></span><span></span><span></span>
+                    </span>
+                    <span class="menu-btn-text" data-i18n="nav_menu">MENU</span>
+                </button>
+            </div>
+
+            <div class="nav-center">
+                <a href="index.html" class="brand-logo">
+                    <div class="logo-monogram">BS</div>
+                    <div class="logo-title">BO SHELBY XIX</div>
+                    <div class="logo-sub">LINEN SUITS</div>
+                </a>
+            </div>
+
+            <div class="nav-actions nav-right">
+                <button class="nav-icon-btn" id="search-trigger" aria-label="Search">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="1.5">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                    </svg>
+                </button>
+
+                <button class="nav-icon-btn" id="profile-trigger" aria-label="Profile">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="1.5">
+                        <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                        <circle cx="12" cy="7" r="4"></circle>
+                    </svg>
+                </button>
+
+                <a href="cart.html" class="nav-icon-btn" id="bag-btn" aria-label="Shopping Bag">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="1.5">
+                        <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <path d="M16 10a4 4 0 0 1-8 0"></path>
+                    </svg>
+                    <span class="bag-count-text">(<span id="bag-count">0</span>)</span>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-overlay" id="mobile-overlay">
+        <button class="overlay-close" id="overlay-close">✕</button>
+        <nav class="mobile-nav">
+            <ul>
+                <li><a href="index.html" class="mobile-nav-link" data-i18n="nav_home">الرئيسية</a></li>
+                <li><a href="shop.html" class="mobile-nav-link" data-i18n="nav_shop">المتجر</a></li>
+                <li><a href="about.html" class="mobile-nav-link" data-i18n="nav_story">قصتنا</a></li>
+                <li><a href="#contact" class="mobile-nav-link" data-i18n="nav_contact">تواصل معنا</a></li>
+            </ul>
+            <!--div class="lang-switcher-drawer">
+                <button class="lang-btn active" data-lang="en" id="btn-en">EN</button>
+                <button class="lang-btn" data-lang="ar" id="btn-ar">AR</button>
+            </div-->
+        </nav>
+        <div class="mobile-overlay-footer">
+            <p>Bo Shelby XIX — Linen Suits</p>
+        </div>
+    </div>
+
+    <!-- ============ HERO SLIDER ============ -->
+    <section class="hero-slider" id="hero">
+        <div class="slider-container">
+            <!-- Slide 1 -->
+            <div class="slide active">
+                <div class="slide-image">
+                    <img src="hero_slider.png" alt="Bo Shelby Linen Suit — Mediterranean" />
+                </div>
+                <div class="slide-content">
+                    <h1 class="slide-title">
+                        <span data-i18n="hero_slide1_title1">Take It Easy.</span>
+                        <span data-i18n="hero_slide1_title2">Live Beautifully.</span>
+                    </h1>
+                    <div class="slide-divider"></div>
+                    <p class="slide-desc" data-i18n="hero_slide1_desc">
+                        Premium linen suits for the man who believes that true elegance whispers.
+                    </p>
+                    <div class="slide-actions">
+                        <a href="shop.html" class="btn-slider" data-i18n="hero_cta_shop">EXPLORE COLLECTION</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slider Controls -->
+        <div class="slider-controls">
+            <div class="slider-dots">
+                <button class="slider-dot active" data-slide="0" aria-label="Slide 1"></button>
+            </div>
+        </div>
+
+        <!-- Circular Scroll Badge -->
+        <div class="slider-scroll-badge">
+            <div class="circle-badge-wrap">
+                <svg class="circle-text-svg" viewBox="0 0 100 100">
+                    <path id="circlePath" d="M 50, 50 m -35, 0 a 35,35 0 1,1 70,0 a 35,35 0 1,1 -70,0" fill="none" />
+                    <text>
+                        <textPath href="#circlePath">✦ SCROLL TO DISCOVER ✦ SCROLL TO DISCOVER </textPath>
+                    </text>
+                </svg>
+                <div class="circle-badge-arrow">
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="12" y1="5" x2="12" y2="19"></line>
+                        <polyline points="19 12 12 19 5 12"></polyline>
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ STATS BAR ============ -->
+    <section class="stats-bar">
+        <div class="stats-bar-inner">
+            <div class="stat-item">
+                <span class="stat-number">XIX</span>
+                <span class="stat-label">SINCE 2019</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+                <span class="stat-number">100%</span>
+                <span class="stat-label" data-i18n="detail_material_title">PREMIUM LINEN</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+                <span class="stat-number">∞</span>
+                <span class="stat-label">TIMELESS DESIGN</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ PROMO COLLECTION SECTION ============ -->
+    <section class="promo-collection">
+        <div class="promo-inner">
+            <div class="promo-text-column">
+                <p class="promo-eyebrow" data-i18n="promo_eyebrow">SS25 COLLECTION</p>
+                <h2 class="promo-title" data-i18n="promo_title">Resort Linen</h2>
+                <p class="promo-desc" data-i18n="promo_desc">Crafted for sun, sea and slow days.</p>
+                <a href="shop.html" class="promo-cta-link" data-i18n="promo_cta">DISCOVER MORE</a>
+            </div>
+            <div class="promo-images-grid">
+                <!-- Card 1: Fabric Button Detail -->
+                <div class="promo-img-card">
+                    <img src="linen_buttons_closeup.png" alt="Linen fabric buttons closeup" />
+                </div>
+                <!-- Card 2: Palm shadow on warm linen -->
+                <div class="promo-img-card">
+                    <img src="palm_shadow_linen.png" alt="Palm shadow on linen" />
+                </div>
+                <!-- Card 3: Coastal sea view -->
+                <div class="promo-img-card">
+                    <img src="mediterranean_sea_cliffs.png" alt="Mediterranean sea and cliffs" />
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ FEATURED COLLECTION ============ -->
+    <section class="collection" id="collection">
+        <div class="section-header">
+            <p class="section-eyebrow" data-i18n="featured_eyebrow">قطع مختارة</p>
+            <h2 class="section-title"><span data-i18n="featured_title">المجموعة</span> <em
+                    data-i18n="featured_title_em">المنتقاة</em></h2>
+            <p class="section-desc" data-i18n="featured_subtitle">كل قطعة حوار هادئ بين الحِرفية والرقي.</p>
+        </div>
+
+        <div class="carousel-wrapper">
+            <button class="carousel-nav-btn prev" id="carousel-prev" aria-label="Previous">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M15 19l-7-7 7-7" />
+                </svg>
+            </button>
+
+            <div class="products-grid carousel-track" id="home-products-grid">
+                <!-- Item 1 -->
+                <div class="product-card">
+                    <div class="product-img-wrap">
+                        <img src="images/products/product-01.png" alt="The Ivory Classic" class="product-img"
+                            loading="lazy" />
+                        <div class="product-overlay">
+                            <div class="product-overlay-cta-wrap">
+                                <button class="quick-view-btn" data-product="1" data-i18n="product_quick_view">عرض
+                                    سريع</button>
+                                <a href="product-detail.html?id=1" class="quick-view-btn"
+                                    style="background:var(--black);color:var(--ivory);"
+                                    data-i18n="product_view_details">عرض التفاصيل</a>
+                            </div>
+                        </div>
+                        <button class="wishlist-btn" aria-label="Add to wishlist">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.5">
+                                <path
+                                    d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+                            </svg>
+                        </button>
+                        <div class="product-badge" data-i18n="badge_new">جديد</div>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-meta">
+                            <span class="product-collection" data-i18n="p1_collection">موناكو</span>
+                            <div class="product-colors">
+                                <span class="color-dot" style="background:#F5F0E8" title="Ivory"></span>
+                            </div>
+                        </div>
+                        <h3 class="product-name"><a href="product-detail.html?id=1" data-i18n="p1_name">الكلاسيك
+                                العاجي</a></h3>
+                        <p class="product-desc" data-i18n="p1_desc">قطعة خالدة من قطعتين بالكتان العاجي الخالص. فخامة
+                            بلا تكلف.</p>
+                        <div class="product-footer">
+                            <span class="product-price">EGP 4,800</span>
+                            <button class="add-to-bag" data-id="1">
+                                <span data-i18n="product_add_bag">أضف للحقيبة</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 2 -->
+                <div class="product-card">
+                    <div class="product-img-wrap">
+                        <img src="images/products/product-02.png" alt="The Coastal Sand" class="product-img"
+                            loading="lazy" />
+                        <div class="product-overlay">
+                            <div class="product-overlay-cta-wrap">
+                                <button class="quick-view-btn" data-product="2" data-i18n="product_quick_view">عرض
+                                    سريع</button>
+                                <a href="product-detail.html?id=2" class="quick-view-btn"
+                                    style="background:var(--black);color:var(--ivory);"
+                                    data-i18n="product_view_details">عرض التفاصيل</a>
+                            </div>
+                        </div>
+                        <button class="wishlist-btn" aria-label="Add to wishlist">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.5">
+                                <path
+                                    d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+                            </svg>
+                        </button>
+                        <div class="product-badge featured-badge" data-i18n="badge_signature">توقيعي</div>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-meta">
+                            <span class="product-collection" data-i18n="p2_collection">سانتوريني</span>
+                            <div class="product-colors">
+                                <span class="color-dot" style="background:#C4A882" title="Sand"></span>
+                            </div>
+                        </div>
+                        <h3 class="product-name"><a href="product-detail.html?id=2" data-i18n="p2_name">رمال الساحل</a>
+                        </h3>
+                        <p class="product-desc" data-i18n="p2_desc">وُلدت من شواطئ البحر المتوسط. درجات رملية دافئة تحمل
+                            روح البحر.</p>
+                        <div class="product-footer">
+                            <span class="product-price">EGP 5,200</span>
+                            <button class="add-to-bag" data-id="2">
+                                <span data-i18n="product_add_bag">أضف للحقيبة</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 3 -->
+                <div class="product-card">
+                    <div class="product-img-wrap">
+                        <img src="images/products/product-03.png" alt="The Midnight Traveller" class="product-img"
+                            loading="lazy" />
+                        <div class="product-overlay">
+                            <div class="product-overlay-cta-wrap">
+                                <button class="quick-view-btn" data-product="3" data-i18n="product_quick_view">عرض
+                                    سريع</button>
+                                <a href="product-detail.html?id=3" class="quick-view-btn"
+                                    style="background:var(--black);color:var(--ivory);"
+                                    data-i18n="product_view_details">عرض التفاصيل</a>
+                            </div>
+                        </div>
+                        <button class="wishlist-btn" aria-label="Add to wishlist">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.5">
+                                <path
+                                    d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-meta">
+                            <span class="product-collection" data-i18n="p3_collection">كابري</span>
+                            <div class="product-colors">
+                                <span class="color-dot" style="background:#1a1a1a" title="Black"></span>
+                            </div>
+                        </div>
+                        <h3 class="product-name"><a href="product-detail.html?id=3" data-i18n="p3_name">المسافر في منتصف
+                                الليل</a></h3>
+                        <p class="product-desc" data-i18n="p3_desc">أناقة تتجاوز المناطق الزمنية. مُصممة للرجل الذي لا
+                            يتوقف.</p>
+                        <div class="product-footer">
+                            <span class="product-price">EGP 5,600</span>
+                            <button class="add-to-bag" data-id="3">
+                                <span data-i18n="product_add_bag">أضف للحقيبة</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 4 -->
+                <div class="product-card">
+                    <div class="product-img-wrap">
+                        <img src="images/products/product-04.jpg" alt="The Stone Gentleman" class="product-img"
+                            loading="lazy" />
+                        <div class="product-overlay">
+                            <div class="product-overlay-cta-wrap">
+                                <button class="quick-view-btn" data-product="4" data-i18n="product_quick_view">عرض
+                                    سريع</button>
+                                <a href="product-detail.html?id=4" class="quick-view-btn"
+                                    style="background:var(--black);color:var(--ivory);"
+                                    data-i18n="product_view_details">عرض التفاصيل</a>
+                            </div>
+                        </div>
+                        <button class="wishlist-btn" aria-label="Add to wishlist">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.5">
+                                <path
+                                    d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-meta">
+                            <span class="product-collection" data-i18n="p4_collection">ميلانو</span>
+                            <div class="product-colors">
+                                <span class="color-dot" style="background:#8A8A7A" title="Stone"></span>
+                            </div>
+                        </div>
+                        <h3 class="product-name"><a href="product-detail.html?id=4" data-i18n="p4_name">الجنتلمان
+                                الحجري</a></h3>
+                        <p class="product-desc" data-i18n="p4_desc">كتان رمادي حجري راقٍ — تصريح هادئ بذوق لا تشوبه
+                            شائبة.</p>
+                        <div class="product-footer">
+                            <span class="product-price">EGP 4,500</span>
+                            <button class="add-to-bag" data-id="4">
+                                <span data-i18n="product_add_bag">أضف للحقيبة</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <button class="carousel-nav-btn next" id="carousel-next" aria-label="Next">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M9 5l7 7-7 7" />
+                </svg>
+            </button>
+        </div>
+
+        <!-- Carousel Progress Indicator -->
+        <div class="carousel-progress-bar">
+            <div class="carousel-progress-fill" id="carousel-progress-fill"></div>
+        </div>
+
+        <div style="text-align: center; margin-top: 45px;">
+            <a href="shop.html" class="btn-ghost" data-i18n="nav_shop">المتجر</a>
+        </div>
+    </section>
+
+    <!-- ============ CATEGORIES TABS SECTION ============ -->
+    <section class="tabs-collection" id="tabs-collection">
+        <div class="section-header">
+            <p class="section-eyebrow" data-i18n="filter_collection">المجموعة</p>
+            <h2 class="section-title"><span data-i18n="explore_series_title">استكشف حسب</span> <em
+                    data-i18n="explore_series_title_em">السلسلة</em></h2>
+            <p class="section-desc" data-i18n="explore_series_subtitle">تصفح تصاميمنا المميزة والمصممة لتناسب أسلوب
+                حياتك.</p>
+        </div>
+
+        <!-- Tabs Controls -->
+        <div class="tabs-controls-wrap">
+            <div class="tabs-controls">
+                <button class="tab-control-btn active" data-tab-collection="classic" data-i18n="filter_classic">السلسلة
+                    الكلاسيكية</button>
+                <button class="tab-control-btn" data-tab-collection="coastal" data-i18n="filter_coastal">سلسلة
+                    الساحل</button>
+                <button class="tab-control-btn" data-tab-collection="travel" data-i18n="filter_travel">سلسلة
+                    السفر</button>
+            </div>
+        </div>
+
+        <!-- Dynamic Tabs Products Grid -->
+        <div class="products-grid" id="tabs-products-grid">
+            <!-- Rendered dynamically by JS -->
+        </div>
+    </section>
+
+    <!-- ============ STORY ============ -->
+    <!--section class="story" id="story">
+        <div class="story-grid">
+            <div class="story-images">
+                <div class="story-img-main">
+                    <img src="https://images.unsplash.com/photo-1490114538077-0a7f8cb49891?w=600&q=80"
+                        alt="Mediterranean inspiration" loading="lazy" />
+                </div>
+                <div class="story-img-secondary">
+                    <img src="https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?w=400&q=80"
+                        alt="Coastal lifestyle" loading="lazy" />
+                    <div class="story-img-quote">
+                        <p>"البحر علّمنا أن أرقى الأشياء لا تحتاج زخرفة."</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="story-content">
+                <p class="section-eyebrow" data-i18n="nav_story">قصتنا</p>
+                <h2 class="story-title"><span data-i18n="about_title"></span><em data-i18n="about_title_em">القصة</em>
+                </h2>
+
+                <div class="story-text">
+                    <p data-i18n="about_p1">وُلد بو شيلبي التاسع عشر من قناعة واحدة: أن البدلة يجب أن تُحسّ بعدم التكلف
+                        كما تبدو.</p>
+                    <p data-i18n="about_p2">كل قطعة تُتصوَّر على شواطئ البحر المتوسط — حيث الضوء صادق، والهواء ملوح،
+                        والوقت يسير بإيقاعه الخاص.</p>
+                </div>
+
+                <div class="story-values">
+                    <div class="value-item">
+                        <div class="value-icon">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.2">
+                                <path d="M12 22s-8-4.5-8-11.8A8 8 0 0 1 12 2a8 8 0 0 1 8 8.2c0 7.3-8 11.8-8 11.8z" />
+                            </svg>
+                        </div>
+                        <div class="value-text">
+                            <strong data-i18n="val1_title">البساطة</strong>
+                            <span data-i18n="val1_desc">لا ضجيج. لا مبالغة. فقط ما ينتمي.</span>
+                        </div>
+
+                    </div>
+                    <div class="value-item">
+                        <div class="value-icon">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.2">
+                                <path
+                                    d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+                            </svg>
+                        </div>
+                        <div class="value-text">
+                            <strong data-i18n="val2_title">الراحة</strong>
+                            <span data-i18n="val2_desc">يُرتدى من قهوة الصباح حتى شاطئ المساء.</span>
+                        </div>
+                    </div>
+                </div>
+
+                <a href="about.html" class="btn-primary">
+                    <span data-i18n="about_cta">تسوق المجموعة</span>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="1.5">
+                        <path d="M5 12h14M12 5l7 7-7 7" />
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </section-->
+
+    <!-- ============ LOOKBOOK STRIP ============ -->
+    <section class="lookbook">
+        <div class="lookbook-label section-header">
+            <p class="section-eyebrow" data-i18n="looks_eyebrow">Styled for Every Horizon</p>
+            <h2 class="section-title"><em data-i18n="looks_title_em">The Look Book</em></h2>
+        </div>
+        <div class="lookbook-grid">
+            <div class="look-item look-tall" id="look-1">
+                <img src="images/products/product-01.png" alt="Look 1" loading="lazy" />
+                <div class="look-hover">
+                    <span data-i18n="p2_name">رمال الساحل</span>
+                </div>
+            </div>
+            <div class="look-stack">
+                <div class="look-item look-detail" id="look-2">
+                    <img src="linen_buttons_closeup.png" alt="Linen fabric buttons closeup" loading="lazy" />
+                    <div class="look-hover"><span data-i18n="detail_material_title">PREMIUM LINEN</span></div>
+                </div>
+                <div class="look-item look-detail" id="look-3">
+                    <img src="mediterranean_sea_cliffs.png" alt="Mediterranean sea and cliffs" loading="lazy" />
+                    <div class="look-hover"><span data-i18n="promo_desc">Crafted for sun, sea and slow days.</span>
+                    </div>
+                </div>
+
+            </div>
+            <div class="look-item look-tall" id="look-4">
+                <img src="images/products/product-02.png" alt="Look 4" loading="lazy" />
+                <div class="look-hover"><span data-i18n="p4_name">الجنتلمان الحجري</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="contact" id="contact">
+        <div class="contact-grid">
+            <div class="contact-info">
+                <p class="section-eyebrow" data-i18n="contact_eyebrow">تواصل معنا</p>
+                <h2 class="contact-title"><span data-i18n="contact_title">تحدّث إلى</span> <em
+                        data-i18n="contact_title_em">أتيليهات</em></h2>
+                <p class="contact-desc" data-i18n="contact_subtitle">لمواعيد خاصة أو طلبات مخصصة أو مجرد حديث عن
+                    الأقمشة.</p>
+
+                <div class="contact-details">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.5">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z">
+                                </path>
+                                <polyline points="22,6 12,13 2,6"></polyline>
+                            </svg>
+                        </div>
+                        <div>
+                            <strong>Email</strong>
+                            <span>info@boshelby.com</span>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.5">
+                                <path
+                                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.41 2 2 0 0 1 3.59 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.96a16 16 0 0 0 6.13 6.13l1.62-1.83a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" />
+                            </svg>
+                        </div>
+                        <div>
+                            <strong>+20 100 XXX XXXX</strong>
+                            <span>WhatsApp Available</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact-form-wrap">
+                <form class="contact-form" id="contact-form">
+                    <h3 data-i18n="contact_send">إرسال الرسالة</h3>
+                    <div class="form-group">
+                        <label for="contact-name" data-i18n="contact_name">الاسم الكامل</label>
+                        <input type="text" id="contact-name" data-i18n-placeholder="contact_name"
+                            placeholder="الاسم الكامل" required />
+                    </div>
+                    <div class="form-group">
+                        <label for="contact-email" data-i18n="contact_email">البريد الإلكتروني</label>
+                        <input type="email" id="contact-email" placeholder="your@email.com" required />
+                    </div>
+                    <div class="form-group">
+                        <label for="contact-message" data-i18n="contact_msg">رسالتك...</label>
+                        <textarea id="contact-message" rows="4" data-i18n-placeholder="contact_msg"
+                            placeholder="رسالتك..."></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary full-width" id="contact-submit">
+                        <span data-i18n="contact_send">إرسال الرسالة</span>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer" id="footer">
+        <div class="footer-inner">
+            <div class="footer-brand">
+                <a href="index.html" class="brand-logo">
+                    <div class="logo-monogram">BS</div>
+                    <div class="logo-title">BO SHELBY</div>
+                    <div class="logo-divider-wrap">
+                        <div class="logo-line"></div>
+                        <div class="logo-xix">X I X</div>
+                        <div class="logo-line"></div>
+                    </div>
+                    <div class="logo-sub">LINEN SUITS</div>
+                </a>
+                <p class="footer-tagline" data-i18n="footer_tagline">Dressed in silence. Defined by detail.</p>
+            </div>
+            <div class="footer-col">
+                <h4 data-i18n="footer_col_collection">Collection</h4>
+                <ul>
+                    <li><a href="shop.html" data-i18n="footer_classic">Monaco</a></li>
+                    <li><a href="shop.html" data-i18n="footer_coastal">Santorini</a></li>
+                    <li><a href="shop.html" data-i18n="footer_travel">Capri</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4 data-i18n="footer_col_brand">The Brand</h4>
+                <ul>
+                    <li><a href="about.html" data-i18n="footer_story">Our Story</a></li>
+                    <li><a href="#contact" data-i18n="footer_contact">Contact</a></li>
+                    <li><a href="return-policy.html" data-i18n="rp_page_title">سياسة الاستبدال</a></li>
+                </ul>
+            </div>
+            <div class="footer-newsletter">
+                <h4 data-i18n="footer_newsletter_title">Stay in the Know</h4>
+                <p data-i18n="footer_newsletter_desc">Quiet updates. New arrivals. Private events.</p>
+                <form class="newsletter-form" onsubmit="return false;">
+                    <input type="email" data-i18n-placeholder="footer_newsletter_placeholder"
+                        placeholder="Your email address" />
+                    <button type="submit" data-i18n="footer_newsletter_btn">Subscribe</button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p data-i18n="footer_rights">&#169; 2025 Bo Shelby XIX. All rights reserved.</p>
+            <div class="footer-bottom-links">
+                <a href="#">Privacy</a>
+                <a href="#">Terms</a>
+                <a href="return-policy.html" data-i18n="rp_page_title">سياسة الاستبدال</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Search Drawer -->
+    <div class="search-drawer" id="search-drawer">
+        <div class="search-drawer-inner">
+            <button class="search-close" id="search-close">✕</button>
+            <div class="search-box">
+                <input type="text" id="search-input" data-i18n-placeholder="search_placeholder"
+                    placeholder="Search the collection..." autocomplete="off" />
+                <button class="search-submit-btn" aria-label="Submit search">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="1.5">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                    </svg>
+                </button>
+            </div>
+            <div class="search-results-preview" id="search-results-preview">
+                <!-- Search results will show here dynamically -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Profile Modal -->
+    <div class="profile-modal-overlay" id="profile-modal-overlay">
+        <div class="profile-modal">
+            <button class="profile-close" id="profile-close">✕</button>
+            <div class="profile-modal-inner">
+                <h3 data-i18n="profile_login_title">Atelier Log In</h3>
+                <form class="profile-login-form" id="profile-login-form" onsubmit="return false;">
+                    <div class="form-group">
+                        <label for="login-email" data-i18n="contact_email">Email Address</label>
+                        <input type="email" id="login-email" placeholder="your@email.com" required />
+                    </div>
+                    <div class="form-group">
+                        <label for="login-pass" data-i18n="contact_msg">Password</label>
+                        <input type="password" id="login-pass" placeholder="••••••••" required />
+                    </div>
+                    <button type="submit" class="btn-primary full-width">
+                        <span data-i18n="profile_login_title">Log In</span>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Quick View Modal -->
+    <div class="modal-overlay" id="modal-overlay">
+        <div class="modal" id="quick-view-modal" role="dialog" aria-label="Product Quick View">
+            <button class="modal-close" id="modal-close">✕</button>
+            <div class="modal-inner" id="modal-inner">
+                <!-- Filled by JS -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast -->
+    <div class="toast" id="toast">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polyline points="20 6 9 17 4 12" />
+        </svg>
+        <span id="toast-msg">Added to bag</span>
+    </div>
+
+    <script src="i18n.js"></script>
+    <script src="main.js"></script>
+</body>
+
+</html>
